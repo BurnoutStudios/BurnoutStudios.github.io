@@ -32,6 +32,7 @@ body {
 }
 
 img { image-rendering: pixelated; max-width: 100%; height: auto; display: block; }
+img.smooth { image-rendering: auto; }
 
 a { color: var(--lilac); text-underline-offset: 3px; }
 a:hover { color: #fff; }
